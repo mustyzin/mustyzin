@@ -1,5 +1,7 @@
 <div align="center">
 
+<!-- <img src="banner.png" width="100%" alt="Zoxx Store"> -->
+
 # ⚡ Musty — Zoxx Store
 
 **Xitar é arte. O resto é desculpa.**
@@ -18,7 +20,7 @@ Cheats, spoofer e painéis feitos por quem joga — não por quem só lê fórum
 
 Dono da **Zoxx Store**. Desenvolvo **cheats, spoofer e ferramentas de performance** pra Windows.
 
-Meu negócio é simples: software que passa, entrega e não te deixa na mão no meio da partida. Sem build vazada de fórum, sem key que morre em três dias, sem enrolação.
+Software que passa, entrega e não te deixa na mão no meio da partida. Sem build vazada de fórum, sem key que morre em três dias, sem enrolação.
 
 ---
 
@@ -29,7 +31,7 @@ Meu negócio é simples: software que passa, entrega e não te deixa na mão no 
 | `01` | **Cheats FPS** | Aimbot com FOV, smooth e prediction ajustáveis · ESP de box, skeleton, nome, distância e loot · Triggerbot · Radar · Configs prontas por arma |
 | `02` | **Spoofer** | Troca de HWID limpa, com backup e reversão — pra voltar a jogar onde te baniram |
 | `03` | **Antros** | Painel em C++ que reconhece o hardware e aplica o preset certo, sem você configurar nada |
-| `04` | **Packs de performance** | `.reg` e `.bat` organizados, foco em frametime e input lag — pra o cheat rodar liso e o jogo não engasgar |
+| `04` | **Packs de performance** | `.reg` e `.bat` organizados, foco em frametime e input lag — pro cheat rodar liso e o jogo não engasgar |
 
 ---
 
@@ -72,3 +74,21 @@ Meu negócio é simples: software que passa, entrega e não te deixa na mão no 
 ---
 
 ## 🧪 Método
+
+| Etapa | O que acontece |
+|---|---|
+| `01` Setup | Confere versão do jogo e o hardware |
+| `02` Preset | Config base por arma e por estilo de jogo |
+| `03` Ajuste | FOV, smooth e prediction calibrados no seu mouse e DPI |
+| `04` Validação | Teste em partida, sem e com, pra ver diferença real |
+| `05` Refino | O que ficou agressivo demais, volta |
+
+---
+
+<div align="center">
+
+**Zoxx Store — se você não xita, você sofre.**
+
+[Discord](https://discord.gg/PwjkvcpXHM) · [Instagram](https://www.instagram.com/zleosuper/) · [TikTok](https://www.tiktok.com/@zleosupers)
+
+</div>
